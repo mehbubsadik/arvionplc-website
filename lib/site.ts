@@ -7,7 +7,7 @@ export const company = {
   tagline: "Built to last.",
   domain: "arvionplc.com",
   address: "Level 4, House no 53-55, Road no 3, Block B, Niketan, Gulshan 1212, Dhaka",
-  phone: "+880 1853-323749", // confirm this is also the holding number
+  phone: "+880 1853-323749",
   email: "info@arvionplc.com",
   indexable: false, // flip to true at launch
 };
