@@ -4,7 +4,7 @@
 
 export const company = {
   name: "Arvion PLC",
-  tagline: "", // pending from Sadik Bhai
+  tagline: "Built to last.",
   domain: "arvionplc.com",
   address: "Level 4, House no 53-55, Road no 3, Block B, Niketan, Gulshan 1212, Dhaka",
   phone: "+880 1853-323749", // confirm this is also the holding number
