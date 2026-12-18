@@ -8,7 +8,7 @@ export const company = {
   domain: "arvionplc.com",
   address: "Level 4, House no 53-55, Road no 3, Block B, Niketan, Gulshan 1212, Dhaka",
   phone: "+880 1853-323749", // confirm this is also the holding number
-  email: "", // pending
+  email: "info@arvionplc.com",
   indexable: false, // flip to true at launch
 };
 
@@ -37,7 +37,7 @@ export const concerns: Concern[] = [
     sector: "Retail",
     blurb: "Menswear and footwear, with more categories on the way.",
     url: "https://arvionlifestyle.com",
-    status: "soon",
+    status: "live",
   },
   {
     slug: "goprint-bangladesh",
@@ -51,10 +51,10 @@ export const concerns: Concern[] = [
 
 export const leadership = [
   {
-    name: "Abir",
-    role: "Chief Executive Officer",
-    bio: "", // pending
-    photo: "", // pending, e.g. /abir.jpg in /public
+    name: "Abir Rahman",
+    role: "Founder and Chief Executive Officer",
+    bio: "Abir founded Arvion and leads the group as Chief Executive Officer. He sets the vision and strategy across every concern, and holds each one to the same standard of quality and accountability.",
+    photo: "/abir.webp",
   },
 ];
 
