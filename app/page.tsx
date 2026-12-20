@@ -71,16 +71,29 @@ export default function Home() {
                   href={c.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex h-full flex-col justify-between rounded-3xl border border-white/10 bg-white/[0.04] p-8 backdrop-blur transition hover:border-lime/60 hover:bg-white/[0.07]"
+                  className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] backdrop-blur transition hover:border-lime/60 hover:bg-white/[0.07]"
                 >
-                  <div>
-                    <p className="text-xs uppercase tracking-[0.2em] text-lime">{c.sector}</p>
-                    <h3 className="font-display mt-6 text-4xl">{c.name}</h3>
-                    <p className="mt-4 text-sm leading-relaxed text-ivory/65">{c.blurb}</p>
+                  {c.preview && (
+                    <div className="aspect-[12/5] w-full overflow-hidden border-b border-white/10 bg-ink">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={c.preview}
+                        alt={`${c.name} website preview`}
+                        loading="lazy"
+                        className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+                      />
+                    </div>
+                  )}
+                  <div className="flex flex-1 flex-col justify-between p-8">
+                    <div>
+                      <p className="text-xs uppercase tracking-[0.2em] text-lime">{c.sector}</p>
+                      <h3 className="font-display mt-6 text-4xl">{c.name}</h3>
+                      <p className="mt-4 text-sm leading-relaxed text-ivory/65">{c.blurb}</p>
+                    </div>
+                    <p className="mt-10 text-sm text-ivory/80 transition group-hover:text-lime">
+                      {c.status === "soon" ? "Coming soon" : "Visit website"} →
+                    </p>
                   </div>
-                  <p className="mt-10 text-sm text-ivory/80 transition group-hover:text-lime">
-                    {c.status === "soon" ? "Coming soon" : "Visit website"} →
-                  </p>
                 </a>
               </Reveal>
             ))}

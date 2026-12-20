@@ -14,6 +14,7 @@ export const company = {
 
 export type Concern = {
   slug: string;
+  preview?: string;
   name: string;
   sector: string;
   blurb: string;
@@ -24,6 +25,7 @@ export type Concern = {
 export const concerns: Concern[] = [
   {
     slug: "arvion-agency",
+    preview: "/previews/arvion-agency.webp",
     name: "Arvion Agency",
     sector: "Integrated Marketing",
     blurb:
@@ -33,6 +35,7 @@ export const concerns: Concern[] = [
   },
   {
     slug: "arvion-lifestyle",
+    preview: "/previews/arvion-lifestyle.webp",
     name: "Arvion Lifestyle",
     sector: "Retail",
     blurb: "Menswear and footwear, with more categories on the way.",
@@ -41,6 +44,7 @@ export const concerns: Concern[] = [
   },
   {
     slug: "goprint-bangladesh",
+    preview: "/previews/goprint-bangladesh.webp",
     name: "GoPrint Bangladesh",
     sector: "Printing and Packaging",
     blurb: "Printing and packaging solutions for businesses across Bangladesh.",
