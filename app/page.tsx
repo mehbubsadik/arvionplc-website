@@ -10,9 +10,8 @@ export default function Home() {
         <div className="pointer-events-none absolute -right-40 top-1/4 h-[34rem] w-[34rem] rounded-full bg-indigo opacity-60 blur-3xl" />
         <div className="pointer-events-none absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-lime/60 to-transparent" />
         <div className="relative mx-auto w-full max-w-6xl px-6 pb-24 pt-40">
-          <p className="text-xs uppercase tracking-[0.3em] text-lime">{company.name}</p>
-          <h1 className="font-display mt-8 max-w-4xl text-6xl leading-[0.95] md:text-8xl">
-            A family of businesses,
+          <h1 className="font-display max-w-4xl text-6xl leading-[0.95] md:text-8xl">
+            {company.name},
             <br />
             built to <span className="text-lime">last</span>.
           </h1>
