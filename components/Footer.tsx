@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { company, concerns, nav } from "@/lib/site";
 
@@ -6,7 +7,13 @@ export default function Footer() {
     <footer className="bg-ink text-ivory">
       <div className="mx-auto grid max-w-6xl gap-12 px-6 py-20 md:grid-cols-3">
         <div>
-          <p className="font-display text-3xl">{company.name}</p>
+          <Image
+            src="/brand/arvion-plc-lockup-compact-on-dark.svg"
+            alt={company.name}
+            width={248}
+            height={44}
+            className="h-11 w-auto"
+          />
           {company.tagline && (
             <p className="mt-3 max-w-xs text-sm text-ivory/60">{company.tagline}</p>
           )}
