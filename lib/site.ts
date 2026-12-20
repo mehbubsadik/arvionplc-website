@@ -6,7 +6,7 @@ export const company = {
   name: "Arvion PLC",
   tagline: "Built to last.",
   domain: "arvionplc.com",
-  address: "Level 4, House no 53-55, Road no 3, Block B, Niketan, Gulshan 1212, Dhaka",
+  address: "Level 4, House 53-55, Road 3, Block B, Niketan, Gulshan, Dhaka 1212",
   phone: "+880 1853-323749",
   email: "info@arvionplc.com",
   indexable: false, // flip to true at launch
@@ -57,7 +57,7 @@ export const leadership = [
   {
     name: "Abir Rahman",
     role: "Founder and Chief Executive Officer",
-    bio: "Abir founded Arvion and leads the group as Chief Executive Officer. He sets the vision and strategy across every concern, and holds each one to the same standard of quality and accountability.",
+    bio: "Abir founded Arvion and shapes the vision and strategy behind every concern in the group. He holds each business to one standard of quality and accountability.",
     photo: "/abir.webp",
   },
 ];

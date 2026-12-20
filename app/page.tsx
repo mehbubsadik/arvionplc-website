@@ -16,8 +16,8 @@ export default function Home() {
             built to <span className="text-lime">last</span>.
           </h1>
           <p className="mt-10 max-w-xl text-lg leading-relaxed text-ivory/70">
-            {company.name} is the holding company behind a growing group of ventures
-            in marketing, retail, and printing and packaging.
+            {company.name} is the holding company behind a growing group of businesses
+            across marketing, retail, and printing &amp; packaging.
           </p>
           <div className="mt-12 flex flex-wrap gap-4">
             <Link
@@ -47,12 +47,12 @@ export default function Home() {
         <Reveal delay={120} className="mt-10 grid gap-10 md:grid-cols-2">
           <p className="leading-relaxed text-ink/70">
             {company.name} brings its concerns together under one roof. Each business
-            runs with its own identity and its own team, while sharing the same
-            discipline, the same quality bar and the same long view.
+            keeps its own identity and its own team. What they share is the discipline
+            behind the work, a single quality bar and a long-term view.
           </p>
           <p className="leading-relaxed text-ink/70">
-            New ventures join the group as they are ready. The aim stays the same:
-            build businesses that earn trust and keep it.
+            New ventures join the group when they are ready, not before. The aim does
+            not change: build businesses that earn trust and keep it.
           </p>
         </Reveal>
       </section>
@@ -123,7 +123,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-6">
           <Reveal>
             <p className="text-xs uppercase tracking-[0.3em] text-lime">Leadership</p>
-            <h2 className="font-display mt-6 text-5xl md:text-6xl">The people behind the group</h2>
+            <h2 className="font-display mt-6 text-5xl md:text-6xl">Leading the group</h2>
           </Reveal>
           <div className="mt-14 grid gap-10 md:grid-cols-3">
             {leadership.map((p) => (
